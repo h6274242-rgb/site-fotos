@@ -1,0 +1,23 @@
+  <script>
+  if (localStorage.getItem("logado") !== "sim") {
+    window.location.href = "login.html";
+  }
+</script>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Galeria</h2>
+<div class="galeria"></div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
